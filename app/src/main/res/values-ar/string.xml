@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">store</string>
+    <string name="login">تسجيل الدخول</string>
+
+    <string name="signup">انشاء حساب</string>
+
+
+    <string name="login_body">يرجى ملء النموذج للمتابعة</string>
+
+    <string name="login_body_un">ليس لديك حساب؟ </string>
+    <string name="signup_body_un">هل لديك حساب بالفعل؟  </string>
+
+
+    <string name="password">كلمة المرور</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="email">الايميل</string>
+    <string name="name">الاسم</string>
+
+    <string name="password_required">لا يمكن أن تكون كلمة المرور فارغة</string>
+    <string name="username_required">لا يمكن أن يكون اسم المستخدم فارغة</string>
+    <string name="email_required">لا يمكن أن يكون الايميل فارغة</string>
+    <string name="name_required">لا يمكن أن يكون الاسم فارغة</string>
+
+    <string name="input_required"> فشل التحقق من صحة الإدخال</string>
+    <string name="no_internet_connection">لا يوجد اتصال بالانترنت</string>
+
+
+    <string name="home">الرئيسية</string>
+    <string name="cart">السلة</string>
+    <string name="favorite">المفضلة</string>
+    <string name="profile">البروفايل</string>
+
+
+    <string name="size">النمرة</string>
+    <string name="description">الوصف</string>
+    <string name="total_price">السعر الكلي</string>
+    <string name="more">المزيد</string>
+    <string name="add_to_cart">اضافة الى السلة</string>
+
+    <string name="phone">الهاتف</string>
+    <string name="address">العنوان</string>
+    <string name="edite">التعديل</string>
+    <string name="save_edite">حفظ التعديل</string>
+    <string name="cancel_edite">الغاء التعديل</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="info_connect">معلومات الاتصال</string>
+
+    <string name="confirm">نعم</string>
+    <string name="cancel">الغاء</string>
+
+    <string name="confirm_title">تأكيد تسجيل الخروج</string>
+    <string name="confirm_desc">هل أنت متأكد أنك تريد تسجيل الخروج؟</string>
+
+    <string name="quantity">الكمية</string>
+
+
+    <string name="coupon_appliedd"> تم تطبيق الكوبون</string>
+    <string name="coupon_code">رمز القسيمة</string>
+    <string name="total_quantity">الكمية الكلية</string>
+    <string name="subtotal">المجموع الفرعي</string>
+    <string name="discount">قيمة الخصم</string>
+    <string name="grand_total">المجموع الكلي</string>
+    <string name="apply">تطبيق</string>
+    <string name="proceed_to_payment">المتابعة للدفع</string>
+    <string name="coupon_used_successfully">تم استخدام الكوبون بنجاح</string>
+
+
+
+    <string name="complete">المتابعة</string>
+
+
+
+
+    <string name="empty_prodcut">لا توجد منتجات في هذا القسم</string>
+
+
+
+    <string name="search">بحث</string>
+    <string name="search_products">بحث عن المنتجات</string>
+
+    <string name="start_search"> ابدأ الكتابة للبحث</string>
+    <string name="start_search_result"> لم يتم العثور على نتائج ل</string>
+
+    <string name="empty_card">لا توجد منتجات في السلة</string>
+
+    <string name="recommended_for_you">موصى به لك</string>
+
+
+    <string name="favorites_title">المفضلة</string>
+    <string name="no_favorite_items">لم تقم باضافة منتجات الى المفضلى</string>
+    <string name="retry">retry</string>
+    <string name="no_cart_items">لا يوجد منتجات في السلة</string>
+    <string name="unexpected_error">An unexpected error occurred</string>
+    <string name="failed_to_load_products_for_search">فشل في تحميل المنتجات للبحث</string>
+
+
+
+    <string name="please_login">Please log in to proceed.</string>
+    <string name="added_successfully">تمت الاضافة للسلة بنجاح</string>
+    <string name="an_error_occurred">An unexpected error occurred.</string>
+    <string name="deleted_successfully">تمت عملية الحذف من السلة بنجاح.</string>
+    <string name="failed_to_delete">فشل في حذف المنتج من السلة.</string>
+    <string name="coupon_applied">تمت عملية تطبيق الخصم بنجاح.</string>
+    <string name="invalid_coupon_code">Invalid coupon code.</string>
+    <string name="failed_to_load_cart">فشل في تحميل بيانات السلة</string>
+
+
+
+    <string name="error_card">بيانات السلة فارغة أو غير صالحة</string>
+    <string name="add_card">تمت الإضافة إلى السلة</string>
+    <string name="add_card_error">حدث خطأ أثناء الإضافة</string>
+    <string name="delete_card">تم حذف المنتج من السلة</string>
+    <string name="delete_card_error">حدث خطأ أثناء الحذف</string>
+    <string name="connected_error">فشل الاتصال بالخادم</string>
+    <string name="coponeApplay"> تم تطبيق القسيمة بنجاح.</string>
+    <string name="coponeApplay_error">خطأ في بيانات القسيمة المطبقة.</string>
+
+
+
+
+
+</resources>
